@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mega Mind Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Merriweather:wght@300;400;700&family=Lora:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Raleway:wght@300;400;500;600;700;800&family=Oswald:wght@300;400;500;600;700&family=PT+Serif:wght@400;700&family=Crimson+Text:wght@400;600;700&family=Source+Serif+4:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<script src="/data.js"></script>
+<script src="/main.js"></script>
+</head>
+<body>
+
+<!-- ══ LANDING PAGE ══ -->
+<div id="landingPage" style="position:fixed;inset:0;z-index:9999;overflow-y:auto;background:var(--bg)">
+
+  <!-- Animated background -->
+  <div style="position:fixed;inset:0;overflow:hidden;pointer-events:none">
+    <div class="lp-orb lp-orb1"></div>
+    <div class="lp-orb lp-orb2"></div>
+    <div class="lp-orb lp-orb3"></div>
+    <div class="lp-grid"></div>
+  </div>
+
+  <!-- Nav -->
+  <nav class="lp-nav">
+    <div class="lp-logo">🌍 <span>Mega Mind</span> Atlas</div>
+    <div style="display:flex;align-items:center;gap:.8rem">
+      <button class="lp-nav-btn" onclick="document.documentElement.setAttribute('data-theme',document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')">🌙</button>
+      <button class="lp-btn-outline" onclick="enterApp()">Launch App →</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="lp-hero">
+    <div class="lp-badge">✦ Interactive World Atlas</div>
+    <h1 class="lp-h1">Explore Every<br><span class="lp-gradient-text">Corner of Earth</span></h1>
+    <p class="lp-desc">196 countries · Real-time AI chat · Voice learning · Interactive maps · World history · Politics · Culture · Foods & more</p>
+    <div class="lp-cta-row">
+      <button class="lp-btn-primary" onclick="enterApp()">
+        <span>Start Exploring</span>
+        <span class="lp-btn-arrow">→</span>
+      </button>
+      <button class="lp-btn-secondary" onclick="scrollToFeatures()">
+        See Features
+      </button>
+    </div>
+    <!-- Stats row -->
+    <div class="lp-stats">
+      <div class="lp-stat"><div class="lp-stat-num">196</div><div class="lp-stat-lbl">Countries</div></div>
+      <div class="lp-stat-div"></div>
+      <div class="lp-stat"><div class="lp-stat-num">20+</div><div class="lp-stat-lbl">Languages</div></div>
+      <div class="lp-stat-div"></div>
+      <div class="lp-stat"><div class="lp-stat-num">30+</div><div class="lp-stat-lbl">Sections</div></div>
+      <div class="lp-stat-div"></div>
+      <div class="lp-stat"><div class="lp-stat-num">AI</div><div class="lp-stat-lbl">Powered</div></div>
+    </div>
+  </section>
+
+  <!-- Globe animation -->
+  <div class="lp-globe-wrap">
+    <div class="lp-globe">🌍</div>
+    <div class="lp-globe-ring lp-ring1"></div>
+    <div class="lp-globe-ring lp-ring2"></div>
+    <div class="lp-globe-ring lp-ring3"></div>
+  </div>
+
+  <!-- Features -->
+  <section class="lp-features" id="featuresSection">
+    <div class="lp-section-label">Everything you need</div>
+    <h2 class="lp-h2">What's Inside?</h2>
+    <div class="lp-features-grid">
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🗺️</div>
+        <div class="lp-feat-title">Atlas Explorer</div>
+        <div class="lp-feat-desc">Deep dive into all 196 countries with flags, capitals, GDP, culture, food, landmarks and fun facts</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🤖</div>
+        <div class="lp-feat-title">AI Assistant</div>
+        <div class="lp-feat-desc">Ask anything about the world — powered by Claude AI. Smart search bar with instant AI responses</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🎙️</div>
+        <div class="lp-feat-title">Voice Learning</div>
+        <div class="lp-feat-desc">Speak country names, hear pronunciations in 20+ languages, 100+ phrases with cultural notes</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🗺️</div>
+        <div class="lp-feat-title">Interactive Map</div>
+        <div class="lp-feat-desc">Click any country on the visual map to instantly see its complete profile and statistics</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">📜</div>
+        <div class="lp-feat-title">History Timeline</div>
+        <div class="lp-feat-desc">5,000 years of exploration — from Ancient Egypt to the Moon Landing and beyond</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">⚖️</div>
+        <div class="lp-feat-title">Country Compare</div>
+        <div class="lp-feat-desc">Compare any two countries side by side — population, GDP, culture, language, government</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🏛️</div>
+        <div class="lp-feat-title">World Politics</div>
+        <div class="lp-feat-desc">Political systems, world leaders, major elections, and ongoing conflicts explained clearly</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🧠</div>
+        <div class="lp-feat-title">AI Quiz</div>
+        <div class="lp-feat-desc">Test your knowledge with AI-generated geography quizzes — 100+ questions on demand</div>
+      </div>
+      <div class="lp-feat-card" onclick="enterApp()">
+        <div class="lp-feat-icon">🍜</div>
+        <div class="lp-feat-title">Foods of the World</div>
+        <div class="lp-feat-desc">22 iconic dishes with full history, origin stories, and cultural significance</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech stack -->
+  <section class="lp-tech">
+    <div class="lp-section-label">Architecture</div>
+    <h2 class="lp-h2">Built on Microservices</h2>
+    <div class="lp-tech-grid">
+      <div class="lp-tech-item"><span>⚙️</span> 8 Independent Services</div>
+      <div class="lp-tech-item"><span>📨</span> Apache Kafka</div>
+      <div class="lp-tech-item"><span>🗄️</span> PostgreSQL + MongoDB</div>
+      <div class="lp-tech-item"><span>⚡</span> Redis Cache</div>
+      <div class="lp-tech-item"><span>🤖</span> Claude AI API</div>
+      <div class="lp-tech-item"><span>🔒</span> JWT Auth</div>
+      <div class="lp-tech-item"><span>🌐</span> REST + WebSocket</div>
+      <div class="lp-tech-item"><span>🐳</span> Docker Ready</div>
+    </div>
+  </section>
+
+  <!-- CTA bottom -->
+  <section class="lp-cta-section">
+    <div class="lp-cta-glow"></div>
+    <h2 class="lp-h2" style="font-size:2.5rem;margin-bottom:1rem">Ready to Explore?</h2>
+    <p class="lp-desc" style="margin-bottom:2rem">196 countries are waiting. Start your journey now.</p>
+    <button class="lp-btn-primary lp-btn-xl" onclick="enterApp()">
+      <span>🚀 Launch Mega Mind Atlas</span>
+      <span class="lp-btn-arrow">→</span>
+    </button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="lp-footer">
+    <div class="lp-logo" style="font-size:.95rem">🌍 Mega Mind Atlas</div>
+    <div style="font-size:.75rem;color:var(--text2);margin-top:.4rem">Interactive World Atlas · Microservices Architecture · Powered by Syed Saqeebul Islam & Team</div>
+  </footer>
+</div>
+
+<!-- ══ PIN LOCK SCREEN ══ -->
+<div id="pinLockScreen" style="position:fixed;inset:0;z-index:9998;background:var(--bg);display:none;flex-direction:column;align-items:center;justify-content:center">
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:28px;padding:2.5rem 2rem;text-align:center;width:min(340px,90vw);box-shadow:0 28px 80px rgba(0,0,0,.4)">
+    <div style="font-size:3rem;margin-bottom:.6rem">🔒</div>
+    <div style="font-size:1.2rem;font-weight:900;margin-bottom:.25rem">App Locked</div>
+    <div style="font-size:.8rem;color:var(--text2);margin-bottom:1.8rem">Enter your 4-digit PIN to continue</div>
+    <div style="display:flex;justify-content:center;gap:.9rem;margin-bottom:1.5rem" id="pinDots">
+      <div class="pin-dot" id="pd0"></div>
+      <div class="pin-dot" id="pd1"></div>
+      <div class="pin-dot" id="pd2"></div>
+      <div class="pin-dot" id="pd3"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;max-width:240px;margin:0 auto 1rem">
+      <button class="pin-key" onclick="pinPress('1')">1</button>
+      <button class="pin-key" onclick="pinPress('2')">2</button>
+      <button class="pin-key" onclick="pinPress('3')">3</button>
+      <button class="pin-key" onclick="pinPress('4')">4</button>
+      <button class="pin-key" onclick="pinPress('5')">5</button>
+      <button class="pin-key" onclick="pinPress('6')">6</button>
+      <button class="pin-key" onclick="pinPress('7')">7</button>
+      <button class="pin-key" onclick="pinPress('8')">8</button>
+      <button class="pin-key" onclick="pinPress('9')">9</button>
+      <button class="pin-key pin-key-clear" onclick="pinDelete()">⌫</button>
+      <button class="pin-key" onclick="pinPress('0')">0</button>
+      <button class="pin-key pin-key-ok" onclick="verifyPin()">OK</button>
+    </div>
+    <div id="pinError" style="font-size:.78rem;color:#ef4444;min-height:1.1rem;font-weight:700"></div>
+  </div>
+</div>
+
+<!-- ══ MAIN APP (hidden until enterApp()) ══ -->
+<div id="mainApp" style="display:none">
+
+<div class="topbar">
+  <div style="display:flex;align-items:center;gap:.6rem;">
+    <button onclick="goBackHome()" style="display:flex;align-items:center;gap:.4rem;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.35rem .75rem;color:var(--text2);font-family:var(--font-body);font-size:.8rem;font-weight:700;cursor:pointer;transition:all .2s;white-space:nowrap;margin-right:.3rem" onmouseover="this.style.borderColor='var(--accent)';this.style.color='var(--accent)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text2)'" title="Back to Home">← Home</button>
+    <div class="three-dot-wrap">
+      <button class="three-dot-btn" onclick="toggleMoreMenu()" id="moreBtn" title="More options">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="more-menu" id="moreMenu">
+        <div class="more-menu-title">⚙️ More Options</div>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('favModal')">⭐ Favourites <span id="moreNavFavBadge" class="fav-badge" style="display:none;margin-left:auto">0</span></button>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('historyModal')">🕐 History</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('settingsModal')">⚙️ Settings</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('helpModal')">❓ Help</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('feedbackModal')">💬 Send Feedback</button>
+        <div class="more-menu-divider"></div>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('privacyModal')">🔒 Privacy Policy</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();openModal('termsModal')">📄 Terms & Conditions</button>
+      </div>
+    </div>
+    <div class="logo">🌍 Mega Mind <span>Atlas</span></div>
+  </div>
+
+  <div class="global-search">
+    <span class="search-icon" id="searchModeIcon">🔍</span>
+    <input type="text" id="globalSearch"
+      placeholder="Search or ask AI anything…"
+      oninput="smartSearchHandler()"
+      onblur="setTimeout(()=>closeSearch(),200)"
+      onkeydown="handleSearchKey(event)"
+    />
+    <button class="search-ai-toggle" id="searchAiToggle" onclick="toggleSearchMode()" title="Switch between Search and AI Chat">
+      <span id="searchAiLabel">🤖 AI</span>
+    </button>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-ai-panel" id="searchAiPanel">
+      <div class="search-ai-messages" id="searchAiMessages">
+        <div class="sai-msg ai">👋 Hi! Ask me anything about geography, countries, history, culture or the world!</div>
+      </div>
+      <div class="search-ai-suggestions" id="searchAiSuggestions">
+        <button class="sai-sug" onclick="askSearchAI('What is the largest country?')">Largest country?</button>
+        <button class="sai-sug" onclick="askSearchAI('Tell me about Japan')">About Japan 🇯🇵</button>
+        <button class="sai-sug" onclick="askSearchAI('Compare India and China')">India vs China</button>
+        <button class="sai-sug" onclick="askSearchAI('Most interesting world facts')">Fun world facts</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-right">
+      <button onclick="openApiKeyModal()" style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.35rem .75rem;font-size:.75rem;font-weight:700;cursor:pointer;color:var(--text2);font-family:var(--font-body);transition:all .2s;white-space:nowrap;">🔑 API Key</button>
+    <span class="badge-pill" style="color:var(--accent3)">195+ Countries</span>
+    <div class="font-picker-wrap">
+      <button class="font-picker-btn" onclick="toggleFontPicker()" id="fontPickerBtn">Choose Font</button>
+      <div class="font-picker-menu" id="fontPickerMenu">
+        <div class="font-picker-title">🔤 Sans-Serif</div>
+        <button class="font-opt active-font" id="fo-poppins" onclick="setFont('poppins','Poppins')" style="font-family:'Poppins',sans-serif">
+          <span class="font-opt-name">Poppins</span><span class="font-opt-sample">Aa — Clean Geometric</span>
+        </button>
+        <button class="font-opt" id="fo-roboto" onclick="setFont('roboto','Roboto')" style="font-family:'Roboto',sans-serif">
+          <span class="font-opt-name">Roboto</span><span class="font-opt-sample">Aa — Google Material</span>
+        </button>
+        <button class="font-opt" id="fo-inter" onclick="setFont('inter','Inter')" style="font-family:'Inter',sans-serif">
+          <span class="font-opt-name">Inter</span><span class="font-opt-sample">Aa — Modern UI</span>
+        </button>
+        <button class="font-opt" id="fo-nunito" onclick="setFont('nunito','Nunito')" style="font-family:'Nunito',sans-serif">
+          <span class="font-opt-name">Nunito</span><span class="font-opt-sample">Aa — Friendly Round</span>
+        </button>
+        <button class="font-opt" id="fo-montserrat" onclick="setFont('montserrat','Montserrat')" style="font-family:'Montserrat',sans-serif">
+          <span class="font-opt-name">Montserrat</span><span class="font-opt-sample">Aa — Bold Headers</span>
+        </button>
+        <button class="font-opt" id="fo-raleway" onclick="setFont('raleway','Raleway')" style="font-family:'Raleway',sans-serif">
+          <span class="font-opt-name">Raleway</span><span class="font-opt-sample">Aa — Elegant Thin</span>
+        </button>
+        <button class="font-opt" id="fo-oswald" onclick="setFont('oswald','Oswald')" style="font-family:'Oswald',sans-serif">
+          <span class="font-opt-name">Oswald</span><span class="font-opt-sample">Aa — Condensed Strong</span>
+        </button>
+        <button class="font-opt" id="fo-dmsans" onclick="setFont('dmsans','DM Sans')" style="font-family:'DM Sans',sans-serif">
+          <span class="font-opt-name">DM Sans</span><span class="font-opt-sample">Aa — Technical Sharp</span>
+        </button>
+        <button class="font-opt" id="fo-grotesk" onclick="setFont('grotesk','Space Grotesk')" style="font-family:'Space Grotesk',sans-serif">
+          <span class="font-opt-name">Space Grotesk</span><span class="font-opt-sample">Aa — Futuristic</span>
+        </button>
+        <button class="font-opt" id="fo-verdana" onclick="setFont('verdana','Verdana')" style="font-family:'Verdana',sans-serif">
+          <span class="font-opt-name">Verdana</span><span class="font-opt-sample">Aa — Wide & Clear</span>
+        </button>
+        <button class="font-opt" id="fo-trebuchet" onclick="setFont('trebuchet','Trebuchet MS')" style="font-family:'Trebuchet MS',sans-serif">
+          <span class="font-opt-name">Trebuchet MS</span><span class="font-opt-sample">Aa — Web Classic</span>
+        </button>
+        <div class="font-picker-title" style="margin-top:.5rem">✍️ Serif</div>
+        <button class="font-opt" id="fo-times" onclick="setFont('times','Times New Roman')" style="font-family:'Times New Roman',serif">
+          <span class="font-opt-name">Times New Roman</span><span class="font-opt-sample">Aa — Classic Newspaper</span>
+        </button>
+        <button class="font-opt" id="fo-georgia" onclick="setFont('georgia','Georgia')" style="font-family:'Georgia',serif">
+          <span class="font-opt-name">Georgia</span><span class="font-opt-sample">Aa — Elegant Screen</span>
+        </button>
+        <button class="font-opt" id="fo-garamond" onclick="setFont('garamond','Garamond')" style="font-family:'Garamond',serif">
+          <span class="font-opt-name">Garamond</span><span class="font-opt-sample">Aa — Renaissance Book</span>
+        </button>
+        <button class="font-opt" id="fo-playfair" onclick="setFont('playfair','Playfair Display')" style="font-family:'Playfair Display',serif">
+          <span class="font-opt-name">Playfair Display</span><span class="font-opt-sample">Aa — Magazine Luxury</span>
+        </button>
+        <button class="font-opt" id="fo-merriweather" onclick="setFont('merriweather','Merriweather')" style="font-family:'Merriweather',serif">
+          <span class="font-opt-name">Merriweather</span><span class="font-opt-sample">Aa — Readable Book</span>
+        </button>
+        <button class="font-opt" id="fo-lora" onclick="setFont('lora','Lora')" style="font-family:'Lora',serif">
+          <span class="font-opt-name">Lora</span><span class="font-opt-sample">Aa — Literary Elegant</span>
+        </button>
+        <button class="font-opt" id="fo-ptserif" onclick="setFont('ptserif','PT Serif')" style="font-family:'PT Serif',serif">
+          <span class="font-opt-name">PT Serif</span><span class="font-opt-sample">Aa — Balanced Classic</span>
+        </button>
+        <button class="font-opt" id="fo-crimson" onclick="setFont('crimson','Crimson Text')" style="font-family:'Crimson Text',serif">
+          <span class="font-opt-name">Crimson Text</span><span class="font-opt-sample">Aa — Academic Refined</span>
+        </button>
+        <button class="font-opt" id="fo-sourceserif" onclick="setFont('sourceserif','Source Serif 4')" style="font-family:'Source Serif 4',serif">
+          <span class="font-opt-name">Source Serif 4</span><span class="font-opt-sample">Aa — Adobe Editorial</span>
+        </button>
+        <div class="font-size-row">
+          <span class="font-size-label">Size</span>
+          <div class="font-size-btns">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" title="Decrease">A−</button>
+            <button class="font-size-btn" id="fontSizeDisplay" style="width:auto;padding:0 .5rem;pointer-events:none;font-size:.7rem">16px</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" title="Increase">A+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="lang-selector-wrap">
+      <button class="lang-btn" onclick="toggleLangMenu()" id="langBtn">🌐 EN</button>
+      <div class="lang-menu" id="langMenu">
+        <div class="lang-menu-title">🌐 Select Language</div>
+        <button class="lang-opt" onclick="setLang('en')">🇬🇧 English</button>
+        <button class="lang-opt" onclick="setLang('hi')">🇮🇳 हिन्दी</button>
+        <button class="lang-opt" onclick="setLang('mr')">🇮🇳 मराठी</button>
+        <button class="lang-opt" onclick="setLang('fr')">🇫🇷 Français</button>
+        <button class="lang-opt" onclick="setLang('es')">🇪🇸 Español</button>
+        <button class="lang-opt" onclick="setLang('ar')">🇸🇦 العربية</button>
+        <button class="lang-opt" onclick="setLang('zh')">🇨🇳 中文</button>
+        <button class="lang-opt" onclick="setLang('de')">🇩🇪 Deutsch</button>
+        <button class="lang-opt" onclick="setLang('pt')">🇧🇷 Português</button>
+      </div>
+    </div>
+    <button class="theme-toggle" onclick="toggleTheme()">
+      <span id="themeLabel">🌙 Dark</span>
+      <div class="toggle-ball"></div>
+    </button>
+    <div class="proj-dot-wrap">
+      <button class="three-dot-btn proj-dot-btn" onclick="toggleProjMenu()" id="projBtn" title="Project Docs">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="proj-menu" id="projMenu">
+        <div class="more-menu-title">🎓 Project Docs</div>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('architecture',document.querySelector('[onclick*=\'architecture\']'))">🏗️ Architecture</button>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('concepts',document.querySelector('[onclick*=\'concepts\']'))">📚 Key Concepts</button>
+        <div class="more-menu-divider"></div>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('sysoverview',null)">🖥️ System Overview</button>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('sysflow',null)">🔄 System Flow</button>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('features',null)">⚡ Features</button>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('funcreq',null)">✅ Functional Req.</button>
+        <button class="more-menu-item" onclick="closeProjMenu();switchPanel('nonfuncreq',null)">🔒 Non-Functional Req.</button>
+      </div>
+    </div>
+    <div class="profile-wrap" id="profileWrap">
+      
+      <button class="profile-login-btn" id="profileLoginBtn" onclick="openAuthModal('login')" title="Login">
+        <span>👤</span> Login
+      </button>
+      <button class="profile-avatar-btn" id="profileAvatarBtn" onclick="toggleProfileMenu()" style="display:none" title="My Profile">
+        <div class="avatar-circle" id="avatarCircle">?</div>
+      </button>
+      <div class="profile-menu" id="profileMenu">
+        <div class="profile-menu-user">
+          <div class="profile-menu-avatar" id="pmAvatar">?</div>
+          <div>
+            <div class="profile-menu-name" id="pmName">User</div>
+            <div class="profile-menu-email" id="pmEmail"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d7a2a4b2a597b2afb6baa7bbb2f9b4b8ba">[email&#160;protected]</a></div>
+          </div>
+        </div>
+        <div class="more-menu-divider"></div>
+        <button class="more-menu-item" onclick="closeProfileMenu();openProfileModal()">👤 My Profile</button>
+        <button class="more-menu-item" onclick="closeProfileMenu();openModal('favModal')">⭐ Favourites</button>
+        <button class="more-menu-item" onclick="closeProfileMenu();openModal('historyModal')">🕐 History</button>
+        <button class="more-menu-item" onclick="closeProfileMenu();openModal('settingsModal')">⚙️ Settings</button>
+        <div class="more-menu-divider"></div>
+        <button class="more-menu-item" style="color:#ef4444" onclick="closeProfileMenu();logoutUser()">🚪 Logout</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="app-body">
+  
+  <nav class="sidebar-nav">
+    <div class="nav-section-label" data-i18n="sec_explore">Explore</div>
+    <button class="nav-item active" onclick="switchPanel('atlas',this)"><span class="nav-icon">🗺️</span> <span data-i18n="nav_atlas">Atlas Explorer</span></button>
+    <button class="nav-item" onclick="switchPanel('worldmap',this)"><span class="nav-icon">🌍</span> World Map</button>
+    <button class="nav-item" onclick="switchPanel('dailyfacts',this)"><span class="nav-icon">📰</span> Today's Facts</button>
+    <button class="nav-item" onclick="switchPanel('landmarks',this)"><span class="nav-icon">🏛️</span> Landmarks</button>
+    <button class="nav-item" onclick="switchPanel('culture',this)"><span class="nav-icon">🎭</span> Culture & Festivals</button>
+    <button class="nav-item" onclick="switchPanel('top10',this)"><span class="nav-icon">🏆</span> Top 10 Lists</button>
+    <button class="nav-item" onclick="switchPanel('space',this)"><span class="nav-icon">🚀</span> Space & Universe</button>
+    <button class="nav-item" onclick="switchPanel('records',this)"><span class="nav-icon">🎖️</span> World Records</button>
+    <button class="nav-item" onclick="switchPanel('timeline',this)"><span class="nav-icon">📜</span> History Timeline</button>
+    <button class="nav-item" onclick="switchPanel('compare',this)"><span class="nav-icon">⚖️</span> Country Compare</button>
+    <button class="nav-item" onclick="switchPanel('orgs',this)"><span class="nav-icon">🏛️</span> World Org.</button>
+    <button class="nav-item" onclick="switchPanel('foods',this)"><span class="nav-icon">🍜</span> Foods of the World</button>
+    <button class="nav-item" onclick="switchPanel('politics',this)"><span class="nav-icon">🏛️</span> World Politics</button>
+    <button class="nav-item" onclick="switchPanel('mapview',this)"><span class="nav-icon">🗺️</span> Interactive Map</button>
+    <button class="nav-item" onclick="switchPanel('searchengine',this)"><span class="nav-icon">🔍</span> Search Engine</button>
+    <button class="nav-item" onclick="switchPanel('analytics',this)"><span class="nav-icon">📊</span> Analytics</button>
+    <button class="nav-item" onclick="switchPanel('recommend',this)"><span class="nav-icon">💡</span> For You</button>
+    <button class="nav-item" onclick="switchPanel('gamify',this)"><span class="nav-icon">🎮</span> Achievements</button>
+    <button class="nav-item" onclick="switchPanel('aichat',this)"><span class="nav-icon">🤖</span> AI Assistant</button>
+    <button class="nav-item" onclick="switchPanel('voice',this)"><span class="nav-icon">🎙️</span> Voice Learning</button>
+    <button class="nav-item" onclick="switchPanel('currency',this)"><span class="nav-icon">💱</span> <span data-i18n="nav_currency">Currency</span></button>
+    <button class="nav-item" onclick="switchPanel('animals',this)"><span class="nav-icon">🦁</span> <span data-i18n="nav_animals">Animals</span></button>
+    <button class="nav-item" onclick="switchPanel('farming',this)"><span class="nav-icon">🌾</span> <span data-i18n="nav_farming">Farming</span></button>
+    <button class="nav-item" onclick="switchPanel('picnic',this)"><span class="nav-icon">🧺</span> <span data-i18n="nav_picnic">Picnic Spots</span></button>
+    <button class="nav-item" onclick="switchPanel('quiz',this)"><span class="nav-icon">🧠</span> <span data-i18n="nav_quiz">Quiz</span></button>
+
+    <div class="nav-footer">
+      <button class="nav-footer-link" onclick="openModal('privacyModal')">Privacy Policy</button>
+      <span style="color:var(--border)">·</span>
+      <button class="nav-footer-link" onclick="openModal('termsModal')">Terms</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+
+    
+    <div class="panel active" id="panel-atlas">
+      <div class="page-header">
+        <div class="page-title">🗺️ Atlas Explorer</div>
+        <div class="page-sub">geography-service:3001 · <span id="countCount">195</span> countries loaded</div>
+      </div>
+      <div class="atlas-layout">
+        <div class="country-sidebar">
+          <div class="cs-header">Countries — <span id="listCount" style="color:var(--accent)">195</span></div>
+          <div class="cs-search"><input type="text" id="csearch" placeholder="Search…" oninput="renderList()"/></div>
+          <div class="cs-filters">
+            <button class="filter-btn active" onclick="setRegion('All',this)">All</button>
+            <button class="filter-btn" onclick="setRegion('Asia',this)">Asia</button>
+            <button class="filter-btn" onclick="setRegion('Europe',this)">Europe</button>
+            <button class="filter-btn" onclick="setRegion('Americas',this)">Americas</button>
+            <button class="filter-btn" onclick="setRegion('Africa',this)">Africa</button>
+            <button class="filter-btn" onclick="setRegion('Oceania',this)">Oceania</button>
+          </div>
+          <div class="cs-list" id="countryList"></div>
+        </div>
+        <div id="detailArea">
+          <div class="placeholder-box"><span class="p-icon">🌐</span><p style="font-size:.88rem">Select a country to explore</p></div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="panel" id="panel-currency">
+      <div class="page-header"><div class="page-title">💱 World Currencies</div><div class="page-sub">currency-service:3005 · Exchange rates vs $1 USD</div></div>
+      <div class="curr-search-wrap"><span>🔍</span><input type="text" id="currSearch" placeholder="Search currency, country or code…" oninput="renderCurrency()"/></div>
+      <div class="curr-card">
+        <div class="curr-row hdr"><div></div><div>Country</div><div>Currency</div><div>Code</div><div>Rate per $1</div></div>
+        <div id="currencyList"></div>
+      </div>
+    </div>
+
+    
+    <div class="panel" id="panel-animals">
+      <div class="page-header"><div class="page-title">🦁 Animals of the World</div><div class="page-sub">wildlife-service:3006 · Conservation status included</div></div>
+      <div class="two-col" id="animalsGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-farming">
+      <div class="page-header"><div class="page-title">🌾 Agriculture Around the World</div><div class="page-sub">agri-service:3007 · Farming traditions by country</div></div>
+      <div class="two-col" id="farmingGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-picnic">
+      <div class="page-header"><div class="page-title">🧺 Famous Picnic Spots</div><div class="page-sub">travel-service:3008 · Best outdoor spots worldwide</div></div>
+      <div class="two-col" id="picnicGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-quiz">
+      <div class="page-header"><div class="page-title">🧠 AI Quiz Master</div><div class="page-sub">Powered by Claude AI · Unique questions generated every time</div></div>
+
+      <div id="quizModeScreen">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:820px;margin:0 auto 1.5rem;">
+          <div class="qmode-card active-mode" id="modeAI" onclick="selectMode('ai')">
+            <div style="font-size:2.2rem;margin-bottom:.6rem">🤖</div>
+            <div style="font-size:1rem;font-weight:800;margin-bottom:.3rem">AI Generated Quiz</div>
+            <div style="font-size:.78rem;color:var(--text2);line-height:1.5">Claude AI creates fresh, unique questions every time. Choose topic, difficulty, and count.</div>
+            <div style="margin-top:.8rem"><span style="background:rgba(59,130,246,.15);color:var(--accent);border-radius:20px;padding:.2rem .7rem;font-size:.68rem;font-weight:700;border:1px solid rgba(59,130,246,.3)">✨ AI Powered</span></div>
+          </div>
+          <div class="qmode-card" id="modeClassic" onclick="selectMode('classic')">
+            <div style="font-size:2.2rem;margin-bottom:.6rem">📋</div>
+            <div style="font-size:1rem;font-weight:800;margin-bottom:.3rem">Classic Quiz</div>
+            <div style="font-size:.78rem;color:var(--text2);line-height:1.5">20 handcrafted geography questions covering capitals, currencies, animals and landmarks.</div>
+            <div style="margin-top:.8rem"><span style="background:rgba(16,185,129,.15);color:var(--accent2);border-radius:20px;padding:.2rem .7rem;font-size:.68rem;font-weight:700;border:1px solid rgba(16,185,129,.3)">⚡ No API Key</span></div>
+          </div>
+        </div>
+
+        <div id="aiSettings" style="max-width:820px;margin:0 auto;">
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.8rem;box-shadow:var(--shadow);">
+            <div style="font-size:1rem;font-weight:800;margin-bottom:1.2rem;">🤖 Configure Your AI Quiz</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+              <div>
+                <label style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:.45rem">📚 Topic</label>
+                <select id="aiTopic" style="width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.85rem;outline:none;cursor:pointer;">
+                  <option value="general">🌍 General Geography</option>
+                  <option value="capitals">🏛️ World Capitals</option>
+                  <option value="currency">💱 Currencies & Economics</option>
+                  <option value="animals">🦁 Animals & Wildlife</option>
+                  <option value="culture">🍽️ Culture & Food</option>
+                  <option value="history">📜 History & Independence</option>
+                  <option value="nature">🌿 Nature & Landmarks</option>
+                  <option value="sports">🏆 Sports & Traditions</option>
+                  <option value="mixed" selected>🎲 Mixed (All Topics)</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:.45rem">⚡ Difficulty</label>
+                <select id="aiDifficulty" style="width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.85rem;outline:none;cursor:pointer;">
+                  <option value="easy">🟢 Easy</option>
+                  <option value="medium" selected>🟡 Medium</option>
+                  <option value="hard">🔴 Hard</option>
+                  <option value="mixed">🎲 Mixed</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-bottom:1rem;">
+              <label style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:.45rem">🔢 Number of Questions</label>
+              <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;" id="qcountBtns">
+                <button class="qcount-btn" onclick="setQCount(5,this)">5</button>
+                <button class="qcount-btn active-count" onclick="setQCount(10,this)">10</button>
+                <button class="qcount-btn" onclick="setQCount(15,this)">15</button>
+                <button class="qcount-btn" onclick="setQCount(20,this)">20</button>
+                <button class="qcount-btn" onclick="setQCount(30,this)">30</button>
+                <button class="qcount-btn" onclick="setQCount(50,this)">50</button>
+                <div style="display:flex;align-items:center;gap:.4rem;margin-left:.3rem;">
+                  <span style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;white-space:nowrap;">Custom:</span>
+                  <input type="number" id="customQCount" min="1" max="100" placeholder="e.g. 25"
+                    style="width:80px;background:var(--surface2);border:2px solid var(--border);border-radius:10px;padding:.35rem .6rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.85rem;font-weight:700;outline:none;transition:border .2s;"
+                    oninput="setCustomQCount(this)"
+                    onfocus="this.style.borderColor='var(--accent)'"
+                    onblur="this.style.borderColor='var(--border)'"
+                  />
+                </div>
+              </div>
+            </div>
+            <div style="margin-bottom:1.2rem;">
+              <label style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:.45rem">🎯 Focus Region</label>
+              <select id="aiRegion" style="width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.55rem .9rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.85rem;outline:none;cursor:pointer;">
+                <option value="world">🌍 Worldwide</option>
+                <option value="Africa">🌍 Africa</option>
+                <option value="Asia">🌏 Asia</option>
+                <option value="Europe">🌎 Europe</option>
+                <option value="Americas">🌎 The Americas</option>
+                <option value="Oceania">🌊 Oceania</option>
+              </select>
+            </div>
+            <button onclick="startAIQuiz()" id="startAIBtn" style="width:100%;padding:1rem;background:linear-gradient(135deg,var(--accent),var(--accent4));border:none;border-radius:14px;color:#fff;font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:opacity .2s;display:flex;align-items:center;justify-content:center;gap:.6rem;">
+              🤖 Generate AI Quiz
+            </button>
+            <div style="text-align:center;margin-top:.7rem;font-size:.7rem;color:var(--text2);font-family:'DM Mono',monospace;">Powered by Claude · Every quiz is unique</div>
+          </div>
+        </div>
+
+        <div id="classicSettings" style="max-width:820px;margin:0 auto;display:none;">
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.8rem;box-shadow:var(--shadow);">
+            <div style="font-size:1rem;font-weight:800;margin-bottom:1rem;">📋 Classic Geography Quiz</div>
+            <div style="font-size:.83rem;color:var(--text2);margin-bottom:1.3rem;line-height:1.6;">20 handcrafted questions covering world capitals, currencies, animals, and landmarks. No internet required!</div>
+            <button onclick="startClassicQuiz()" style="width:100%;padding:1rem;background:var(--accent2);border:none;border-radius:14px;color:#fff;font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;">⚡ Start Classic Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="quizPlayArea" style="display:none;max-width:820px;margin:0 auto;">
+        <div class="quiz-meta">
+          <div style="display:flex;align-items:center;gap:.6rem;">
+            <button onclick="backToQuizMenu()" style="background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.3rem .75rem;font-size:.75rem;color:var(--text2);cursor:pointer;font-family:'Syne',sans-serif;transition:background .2s;">← Back</button>
+            <span id="quizModeLabel" style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;"></span>
+          </div>
+          <div class="quiz-score-badge">Score: <span id="scoreDisplay">0</span> / <span id="totalDisplay">0</span></div>
+        </div>
+        <div class="quiz-progress"><div class="quiz-bar" id="quizBar" style="width:0%"></div></div>
+        <div id="quizArea"></div>
+      </div>
+    </div>
+
+    
+    <div class="panel" id="panel-architecture">
+      <div class="page-header"><div class="page-title">🏗️ Microservices Architecture</div><div class="page-sub">8 independent services powering Mega Mind Atlas</div></div>
+      <div class="two-col">
+        <div style="grid-column:span 2;display:flex;justify-content:center;"><div style="display:inline-block;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.5rem 1.8rem;font-size:.85rem;font-weight:600;">🖥️ Client (Browser)</div></div>
+        <div style="grid-column:span 2;display:flex;justify-content:center;"><div style="width:2px;height:14px;background:var(--text2);opacity:.4;"></div></div>
+        <div class="arch-gateway">
+          <div style="font-size:.62rem;color:var(--accent);font-family:'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.25rem;">API Gateway — Entry Point</div>
+          <div style="font-size:.98rem;font-weight:700;">🔀 API Gateway <span style="font-family:'DM Mono',monospace;font-size:.7rem;color:var(--text2)">:8080</span></div>
+          <div style="font-size:.73rem;color:var(--text2);margin-top:.25rem;">Routes · Auth · Rate Limiting · Load Balancing</div>
+        </div>
+        <div class="sec-div">↓ Core Services</div>
+        <div class="arch-svc" style="border-top:3px solid var(--accent)"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🌍</div><div style="font-size:.83rem;font-weight:700">Geography Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3001 · PostgreSQL</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Country data, capitals, borders, languages.</p><div class="ep"><span class="m-g">GET</span>/countries</div><div class="ep"><span class="m-g">GET</span>/countries/:id</div><div class="ep"><span class="m-p">POST</span>/countries</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid var(--accent2)"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">👥</div><div style="font-size:.83rem;font-weight:700">Population Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3002 · MongoDB</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Demographics, density, growth rates.</p><div class="ep"><span class="m-g">GET</span>/population/:id</div><div class="ep"><span class="m-g">GET</span>/density</div><div class="ep"><span class="m-p">POST</span>/update</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid var(--accent3)"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🌡️</div><div style="font-size:.83rem;font-weight:700">Climate Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3003 · TimescaleDB</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Weather, climate zones, temperature.</p><div class="ep"><span class="m-g">GET</span>/climate/:id</div><div class="ep"><span class="m-g">GET</span>/zones</div><div class="ep"><span class="m-p">POST</span>/record</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid var(--accent4)"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🗺️</div><div style="font-size:.83rem;font-weight:700">Map Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3004 · Redis+S3</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Map tiles, GeoJSON, coordinates.</p><div class="ep"><span class="m-g">GET</span>/tiles/:z/:x/:y</div><div class="ep"><span class="m-g">GET</span>/borders/:id</div><div class="ep"><span class="m-p">POST</span>/render</div></div></div>
+        <div class="sec-div">↓ Extended Services</div>
+        <div class="arch-svc" style="border-top:3px solid var(--accent5)"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">💱</div><div style="font-size:.83rem;font-weight:700">Currency Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3005 · Redis</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Exchange rates, conversions.</p><div class="ep"><span class="m-g">GET</span>/rates</div><div class="ep"><span class="m-g">GET</span>/convert</div><div class="ep"><span class="m-p">POST</span>/refresh</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid #f97316"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🦁</div><div style="font-size:.83rem;font-weight:700">Wildlife Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3006 · MongoDB</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Animals, habitats, conservation.</p><div class="ep"><span class="m-g">GET</span>/animals</div><div class="ep"><span class="m-g">GET</span>/animals/:country</div><div class="ep"><span class="m-p">POST</span>/sighting</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid #84cc16"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🌾</div><div style="font-size:.83rem;font-weight:700">Agri Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3007 · PostgreSQL</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Farming, crops, agriculture data.</p><div class="ep"><span class="m-g">GET</span>/farming</div><div class="ep"><span class="m-g">GET</span>/crops/:country</div><div class="ep"><span class="m-p">POST</span>/update</div></div></div>
+        <div class="arch-svc" style="border-top:3px solid #06b6d4"><div class="asvc-h"><div style="font-size:1.2rem;margin-bottom:.25rem">🧺</div><div style="font-size:.83rem;font-weight:700">Travel Service</div><div style="font-family:'DM Mono',monospace;font-size:.6rem;color:var(--text2)">:3008 · MongoDB</div></div><div class="asvc-b"><p style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem;line-height:1.5">Tourist spots, picnic locations.</p><div class="ep"><span class="m-g">GET</span>/spots</div><div class="ep"><span class="m-g">GET</span>/spots/:country</div><div class="ep"><span class="m-p">POST</span>/add</div></div></div>
+        <div class="msg-bus"><span style="font-size:1rem">📨</span><div><div style="font-family:'DM Mono',monospace;font-size:.67rem;color:var(--accent4);letter-spacing:.08em">MESSAGE BUS (Kafka)</div><div style="display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.3rem"><span class="ev-chip">country.updated</span><span class="ev-chip">population.changed</span><span class="ev-chip">rate.refreshed</span><span class="ev-chip">animal.sighted</span><span class="ev-chip">climate.recorded</span></div></div></div>
+        <div class="sec-div">Data Stores</div>
+        <div class="db-card"><div style="font-size:1rem;margin-bottom:.2rem">🐘</div><div style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--text)">PostgreSQL</div><div>Country + Farming</div></div>
+        <div class="db-card"><div style="font-size:1rem;margin-bottom:.2rem">🍃</div><div style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--text)">MongoDB</div><div>Population + Wildlife + Travel</div></div>
+        <div class="db-card"><div style="font-size:1rem;margin-bottom:.2rem">⏱️</div><div style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--text)">TimescaleDB</div><div>Climate time-series</div></div>
+        <div class="db-card"><div style="font-size:1rem;margin-bottom:.2rem">⚡</div><div style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--text)">Redis + S3</div><div>Rates cache + Map tiles</div></div>
+      </div>
+      <div class="footer-note">8 independent microservices · Each owns its data · REST APIs + Kafka events</div>
+    </div>
+
+    
+    <div class="panel" id="panel-concepts">
+      <div class="page-header"><div class="page-title">📚 Key Concepts</div><div class="page-sub">The building blocks of microservices architecture</div></div>
+      <div class="two-col" id="conceptsGrid"></div>
+      <div class="footer-note">Microservices = break a big app into small, independent, focused services</div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-worldmap">
+      <div class="page-header"><div class="page-title">🌍 World Map Explorer</div><div class="page-sub">Interactive SVG map · Click any continent to explore</div></div>
+      <div class="two-col" style="gap:1rem;margin-bottom:1.2rem;" id="mapRegionCards"></div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.4rem;box-shadow:var(--shadow);">
+        <div style="font-size:.78rem;font-weight:700;margin-bottom:1rem;color:var(--text2);font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em">🌐 World at a Glance</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;" id="worldStats"></div>
+      </div>
+    </div>
+
+    
+    <div class="panel" id="panel-dailyfacts">
+      <div class="page-header"><div class="page-title">📰 Today's World Facts</div><div class="page-sub">Fresh facts generated daily · Powered by Claude AI</div></div>
+      <div id="factsArea">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;" id="factsGrid"></div>
+      </div>
+    </div>
+
+    
+    <div class="panel" id="panel-landmarks">
+      <div class="page-header"><div class="page-title">🏛️ Famous Landmarks</div><div class="page-sub">50 iconic landmarks across 7 continents</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="landmarkFilters"></div>
+      <div class="two-col" id="landmarksGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-culture">
+      <div class="page-header"><div class="page-title">🎭 Culture & Festivals</div><div class="page-sub">Explore traditions country by country — 500+ word deep-dives</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;" id="cultureRegionTabs"></div>
+      <div id="cultureCountryRow" style="margin-bottom:1rem;display:none;">
+        <div style="font-size:.63rem;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.1em;font-family:'DM Mono',monospace;margin-bottom:.45rem;">Choose a Country</div>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap;" id="cultureCountryBtns"></div>
+      </div>
+      <div class="two-col" id="cultureGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-top10">
+      <div class="page-header"><div class="page-title">🏆 Top 10 Lists</div><div class="page-sub">Rankings, records and remarkable facts</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="top10Tabs"></div>
+      <div id="top10Content"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-space">
+      <div class="page-header"><div class="page-title">🚀 Space & Universe</div><div class="page-sub">Explore the cosmos beyond our planet</div></div>
+      <div class="two-col" id="spaceGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-records">
+      <div class="page-header"><div class="page-title">🎖️ World Records</div><div class="page-sub">The biggest, smallest, fastest and most extreme</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="recordFilters"></div>
+      <div class="two-col" id="recordsGrid"></div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-sysoverview">
+      <div class="page-header">
+        <div class="page-title">🖥️ System Overview</div>
+        <div class="page-sub">High-level architecture of Mega Mind Atlas</div>
+      </div>
+      <div id="sysoverviewContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-sysflow">
+      <div class="page-header">
+        <div class="page-title">🔄 System Flow</div>
+        <div class="page-sub">Request lifecycle · Data flow · Event-driven communication</div>
+      </div>
+      <div id="sysflowContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-features">
+      <div class="page-header">
+        <div class="page-title">⚡ Features of the System</div>
+        <div class="page-sub">Complete feature catalogue of Mega Mind Atlas</div>
+      </div>
+      <div id="featuresContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-funcreq">
+      <div class="page-header">
+        <div class="page-title">✅ Functional Requirements</div>
+        <div class="page-sub">What the system must do — defined behaviours and capabilities</div>
+      </div>
+      <div id="funcreqContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-nonfuncreq">
+      <div class="page-header">
+        <div class="page-title">🔒 Non-Functional Requirements</div>
+        <div class="page-sub">Quality attributes — performance, security, scalability and more</div>
+      </div>
+      <div id="nonfuncreqContent"></div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-timeline">
+      <div class="page-header"><div class="page-title">📜 Explorers History Timeline</div><div class="page-sub">5,000 years of human exploration · Age of Discovery to Space Age</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="timelineFilters"></div>
+      <div id="timelineContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-compare">
+      <div class="page-header"><div class="page-title">⚖️ Country Comparison</div><div class="page-sub">Compare any two countries side by side</div></div>
+      <div id="compareContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-orgs">
+      <div class="page-header"><div class="page-title">🏛️ World Organizations</div><div class="page-sub">International bodies shaping our world</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="orgsFilters"></div>
+      <div class="two-col" id="orgsGrid"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-foods">
+      <div class="page-header"><div class="page-title">🍜 Foods of the World</div><div class="page-sub">Iconic dishes from every corner of the globe</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="foodsFilters"></div>
+      <div class="two-col" id="foodsGrid"></div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-politics">
+      <div class="page-header"><div class="page-title">🏛️ World Politics</div><div class="page-sub">Governments · Elections · Political Systems · Leaders · Conflicts</div></div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;" id="politicsFilters"></div>
+      <div id="politicsContent"></div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-mapview">
+      <div class="page-header"><div class="page-title">🗺️ Interactive World Map</div><div class="page-sub">Click any continent or country to explore · Zoom & Pan</div></div>
+      <div id="mapviewContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-searchengine">
+      <div class="page-header"><div class="page-title">🔍 World Search Engine</div><div class="page-sub">Search across countries · landmarks · foods · festivals · organizations · facts</div></div>
+      <div id="searchEngineContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-analytics">
+      <div class="page-header"><div class="page-title">📊 Analytics Dashboard</div><div class="page-sub">Your activity · Usage stats · Learning progress</div></div>
+      <div id="analyticsContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-recommend">
+      <div class="page-header"><div class="page-title">💡 Recommended For You</div><div class="page-sub">Personalised picks based on your interests</div></div>
+      <div id="recommendContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-gamify">
+      <div class="page-header"><div class="page-title">🎮 Achievements & Badges</div><div class="page-sub">Earn badges · Level up · Track your geography mastery</div></div>
+      <div id="gamifyContent"></div>
+    </div>
+
+    
+    <div class="panel" id="panel-aichat">
+      <div class="page-header"><div class="page-title">🤖 AI Geography Assistant</div><div class="page-sub">Ask anything about the world · Powered by Claude AI</div></div>
+      <div id="aichatContent"></div>
+    </div>
+
+
+    
+    <div class="panel" id="panel-voice">
+      <div class="page-header">
+        <div class="page-title">🎙️ Voice Learning System</div>
+        <div class="page-sub">Speak · Listen · Learn · Quiz by voice · Pronunciation guide</div>
+      </div>
+      <div id="voiceContent"></div>
+    </div>
+
+  </main>
+</div>
+
+
+
+
+<div class="modal-overlay" id="modalOverlay" onclick="closeAllModals()"></div>
+
+
+<div class="modal" id="favModal">
+  <div class="modal-header"><div class="modal-title">⭐ Favourites</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body" id="favBody">
+    <div class="modal-empty" id="favEmpty">No favourites yet. Open a country and tap ⭐ to save it here.</div>
+    <div id="favList"></div>
+  </div>
+</div>
+
+
+<div class="modal" id="historyModal">
+  <div class="modal-header"><div class="modal-title">🕐 Browsing History</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;">
+      <div style="font-size:.72rem;color:var(--text2);font-family:'DM Mono',monospace;">Recently viewed countries</div>
+      <button onclick="clearHistory()" style="font-size:.7rem;color:var(--accent5);background:none;border:none;cursor:pointer;font-family:'Syne',sans-serif;font-weight:600;">Clear All</button>
+    </div>
+    <div class="modal-empty" id="histEmpty">No history yet. Start exploring countries!</div>
+    <div id="histList"></div>
+  </div>
+</div>
+
+
+<div class="modal" id="settingsModal">
+  <div class="modal-header"><div class="modal-title">⚙️ Settings</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div class="settings-group">
+      <div class="settings-label">🎨 Appearance</div>
+      <div class="settings-row">
+        <div><div class="settings-key">Theme</div><div class="settings-desc">Switch between dark and light mode</div></div>
+        <button class="settings-toggle-btn" onclick="toggleTheme();updateSettingsUI()" id="themeSettingBtn">🌙 Dark</button>
+      </div>
+      <div class="settings-row">
+        <div><div class="settings-key">Font Size</div><div class="settings-desc">Adjust text size across the app</div></div>
+        <select id="fontSizeSetting" onchange="applyFontSize(this.value)" class="settings-select">
+          <option value="14">Small</option>
+          <option value="16" selected>Default</option>
+          <option value="18">Large</option>
+          <option value="20">Extra Large</option>
+        </select>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">🗺️ Atlas</div>
+      <div class="settings-row">
+        <div><div class="settings-key">Default Region</div><div class="settings-desc">Which region to show on startup</div></div>
+        <select id="defaultRegionSetting" onchange="saveSetting('defaultRegion',this.value)" class="settings-select">
+          <option value="All">All Regions</option>
+          <option value="Asia">Asia</option>
+          <option value="Europe">Europe</option>
+          <option value="Americas">Americas</option>
+          <option value="Africa">Africa</option>
+          <option value="Oceania">Oceania</option>
+        </select>
+      </div>
+      <div class="settings-row">
+        <div><div class="settings-key">Show Fun Facts</div><div class="settings-desc">Display fun facts on country cards</div></div>
+        <button class="settings-toggle-btn active-toggle" id="funFactToggle" onclick="toggleSetting('showFunFacts','funFactToggle')">ON</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">🧠 Quiz</div>
+      <div class="settings-row">
+        <div><div class="settings-key">Show Explanations</div><div class="settings-desc">Show explanations after each answer</div></div>
+        <button class="settings-toggle-btn active-toggle" id="explainToggle" onclick="toggleSetting('showExplanations','explainToggle')">ON</button>
+      </div>
+      <div class="settings-row">
+        <div><div class="settings-key">Sound Effects</div><div class="settings-desc">Play sounds on correct/wrong answers</div></div>
+        <button class="settings-toggle-btn" id="soundToggle" onclick="toggleSetting('soundEffects','soundToggle')">OFF</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">🔒 App Lock</div>
+      <div class="settings-row">
+        <div><div class="settings-key">PIN Lock</div><div class="settings-desc">Protect app with a 4-digit PIN</div></div>
+        <button class="settings-toggle-btn" id="pinLockToggle" onclick="openPinSetup()">OFF</button>
+      </div>
+      <div id="pinSetupRow" style="display:none;padding-top:.6rem">
+        <div style="font-size:.72rem;color:var(--text2);margin-bottom:.6rem">Enter a 4-digit PIN to secure your app</div>
+        <div style="display:flex;gap:.5rem;align-items:center">
+          <input id="pinSetupInput" type="password" maxlength="4" pattern="[0-9]*" inputmode="numeric"
+            placeholder="••••"
+            style="width:90px;background:var(--surface2);border:1.5px solid var(--border);border-radius:10px;padding:.5rem .8rem;color:var(--text);font-family:var(--font-mono);font-size:1.1rem;outline:none;text-align:center;letter-spacing:.3em"
+            oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+            onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"/>
+          <button onclick="openPinSetup()" style="background:linear-gradient(135deg,var(--accent),var(--accent4));border:none;border-radius:10px;color:#fff;padding:.5rem 1rem;font-family:var(--font-body);font-size:.78rem;font-weight:800;cursor:pointer">Set PIN</button>
+          <button onclick="removePinLock()" id="removePinBtn" style="display:none;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:10px;color:#ef4444;padding:.5rem .9rem;font-family:var(--font-body);font-size:.78rem;font-weight:700;cursor:pointer">Remove</button>
+        </div>
+        <div id="pinSetMsg" style="font-size:.72rem;margin-top:.4rem;min-height:.9rem"></div>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">🔒 Security</div>
+      <div class="settings-row">
+        <div>
+          <div class="settings-key">App Lock (PIN)</div>
+          <div class="settings-desc">Protect app with a 4-digit PIN</div>
+        </div>
+        <button class="settings-toggle-btn" id="pinLockToggle" onclick="openPinSetup()">Set PIN</button>
+      </div>
+      <div class="settings-row" id="pinChangeRow" style="display:none">
+        <div>
+          <div class="settings-key">Change PIN</div>
+          <div class="settings-desc">Update your current PIN</div>
+        </div>
+        <button onclick="openPinSetup('change')" style="background:var(--surface2);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:.35rem .8rem;font-family:var(--font-body);font-size:.75rem;font-weight:700;cursor:pointer;">Change</button>
+      </div>
+      <div class="settings-row" id="pinRemoveRow" style="display:none">
+        <div>
+          <div class="settings-key">Remove PIN</div>
+          <div class="settings-desc">Disable app lock</div>
+        </div>
+        <button onclick="removePinLock()" style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:#ef4444;padding:.35rem .8rem;font-family:var(--font-body);font-size:.75rem;font-weight:700;cursor:pointer;">Remove</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <div class="settings-label">🗑️ Data</div>
+      <div class="settings-row">
+        <div><div class="settings-key">Clear Favourites</div><div class="settings-desc">Remove all saved favourites</div></div>
+        <button onclick="clearFavourites()" style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:#ef4444;padding:.35rem .8rem;font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;cursor:pointer;">Clear</button>
+      </div>
+      <div class="settings-row">
+        <div><div class="settings-key">Clear History</div><div class="settings-desc">Remove browsing history</div></div>
+        <button onclick="clearHistory()" style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:#ef4444;padding:.35rem .8rem;font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;cursor:pointer;">Clear</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="helpModal">
+  <div class="modal-header"><div class="modal-title">❓ Help & Guide</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div class="help-section">
+      <div class="help-q">🗺️ How do I explore countries?</div>
+      <div class="help-a">Click any country in the Atlas Explorer panel. Use the region filters (All, Asia, Europe, etc.) to narrow down. The search bar at the top works across all countries, currencies, and animals.</div>
+    </div>
+    <div class="help-section">
+      <div class="help-q">⭐ How do I save favourites?</div>
+      <div class="help-a">Open any country card and click the ⭐ button in the top-right of the detail panel. Access all your favourites from the sidebar.</div>
+    </div>
+    <div class="help-section">
+      <div class="help-q">🤖 How does the AI Quiz work?</div>
+      <div class="help-a">Go to the Quiz tab and select "AI Generated Quiz". Choose your topic, difficulty, region, and question count, then hit Generate. Claude AI creates fresh, unique questions every time — no two quizzes are the same!</div>
+    </div>
+    <div class="help-section">
+      <div class="help-q">🌐 How do I change the language?</div>
+      <div class="help-a">Click the 🌐 language button in the top-right corner of the topbar. Choose from 9 languages: English, Hindi, Marathi, French, Spanish, Arabic, Chinese, German, and Portuguese.</div>
+    </div>
+    <div class="help-section">
+      <div class="help-q">💱 What do the currency rates mean?</div>
+      <div class="help-a">All rates are shown relative to 1 US Dollar (USD). For example, a rate of 83 for INR means 1 USD = 83 Indian Rupees. Use the search bar to filter currencies quickly.</div>
+    </div>
+    <div class="help-section">
+      <div class="help-q">🏗️ What is the Architecture tab?</div>
+      <div class="help-a">This is a demonstration of microservices architecture. The Architecture tab shows the 8 independent services that would power this app in a real production environment.</div>
+    </div>
+    <div style="margin-top:1.2rem;padding:1rem;background:var(--surface2);border-radius:12px;font-size:.78rem;color:var(--text2);line-height:1.6;text-align:center;">
+      Mega Mind Atlas v4.0 · Built with ❤️ by Syed Saqeebul Islam & Team
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="feedbackModal">
+  <div class="modal-header"><div class="modal-title">💬 Send Feedback</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div id="feedbackForm">
+      <div style="margin-bottom:1rem;">
+        <div class="settings-label" style="margin-bottom:.5rem">What type of feedback?</div>
+        <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
+          <button class="feedback-type-btn active-ftype" onclick="setFeedbackType(this,'bug')">🐛 Bug Report</button>
+          <button class="feedback-type-btn" onclick="setFeedbackType(this,'feature')">💡 Feature Request</button>
+          <button class="feedback-type-btn" onclick="setFeedbackType(this,'content')">📝 Content Issue</button>
+          <button class="feedback-type-btn" onclick="setFeedbackType(this,'praise')">🎉 Praise</button>
+        </div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <div class="settings-label" style="margin-bottom:.5rem">How would you rate the app?</div>
+        <div id="starRating" style="display:flex;gap:.3rem;font-size:1.6rem;">
+          <span class="star" onclick="setRating(1)" style="cursor:pointer;opacity:.4">⭐</span>
+          <span class="star" onclick="setRating(2)" style="cursor:pointer;opacity:.4">⭐</span>
+          <span class="star" onclick="setRating(3)" style="cursor:pointer;opacity:.4">⭐</span>
+          <span class="star" onclick="setRating(4)" style="cursor:pointer;opacity:.4">⭐</span>
+          <span class="star" onclick="setRating(5)" style="cursor:pointer;opacity:.4">⭐</span>
+        </div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <div class="settings-label" style="margin-bottom:.5rem">Your message</div>
+        <textarea id="feedbackText" placeholder="Describe your feedback in detail…" style="width:100%;min-height:110px;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.75rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.85rem;resize:vertical;outline:none;box-sizing:border-box;transition:border .2s;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"></textarea>
+      </div>
+      <button onclick="submitFeedback()" style="width:100%;padding:.85rem;background:linear-gradient(135deg,var(--accent),var(--accent4));border:none;border-radius:12px;color:#fff;font-family:'Syne',sans-serif;font-size:.95rem;font-weight:800;cursor:pointer;">Send Feedback 🚀</button>
+    </div>
+    <div id="feedbackSuccess" style="display:none;text-align:center;padding:2rem 1rem;">
+      <div style="font-size:3rem;margin-bottom:.8rem">🎉</div>
+      <div style="font-size:1.1rem;font-weight:800;margin-bottom:.5rem">Thank you!</div>
+      <div style="font-size:.85rem;color:var(--text2);line-height:1.6">Your feedback has been recorded. We really appreciate you taking the time!</div>
+      <button onclick="resetFeedback()" style="margin-top:1.2rem;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.55rem 1.4rem;font-family:'Syne',sans-serif;font-size:.85rem;font-weight:700;color:var(--text);cursor:pointer;">Send Another</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal modal-lg" id="privacyModal">
+  <div class="modal-header"><div class="modal-title">🔒 Privacy Policy</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div class="legal-section"><div class="legal-h">1. Introduction</div><div class="legal-p">Mega Mind Atlas ("the App") is an educational world geography platform. This Privacy Policy explains how we handle any information within the App.</div></div>
+    <div class="legal-section"><div class="legal-h">2. Data We Collect</div><div class="legal-p">The App stores the following data <strong>locally in your browser only</strong>: your favourite countries, browsing history, and settings preferences. This data never leaves your device and is not transmitted to any server.</div></div>
+    <div class="legal-section"><div class="legal-h">3. AI Quiz Feature</div><div class="legal-p">When you use the AI Quiz, your quiz settings (topic, difficulty, region, count) are sent to the Anthropic Claude API to generate questions. No personal identifying information is included in these requests.</div></div>
+    <div class="legal-section"><div class="legal-h">4. Cookies</div><div class="legal-p">The App does not use cookies or tracking technologies of any kind. All state is managed in-memory or via localStorage in your own browser.</div></div>
+    <div class="legal-section"><div class="legal-h">5. Third-Party Services</div><div class="legal-p">The App uses Google Fonts (Syne and DM Mono) for typography, loaded from Google's CDN. This is subject to Google's own privacy policy. The AI Quiz uses the Anthropic Claude API.</div></div>
+    <div class="legal-section"><div class="legal-h">6. Children's Privacy</div><div class="legal-p">The App is designed as an educational resource suitable for all ages. We do not knowingly collect any personal information from children.</div></div>
+    <div class="legal-section"><div class="legal-h">7. Contact</div><div class="legal-p">For any privacy concerns, please reach out via the Send Feedback option in the app.</div></div>
+    <div class="legal-updated">Last updated: March 2026 · Mega Mind Atlas v4.0</div>
+  </div>
+</div>
+
+
+<div class="modal modal-lg" id="termsModal">
+  <div class="modal-header"><div class="modal-title">📄 Terms & Conditions</div><button class="modal-close" onclick="closeAllModals()">✕</button></div>
+  <div class="modal-body">
+    <div class="legal-section"><div class="legal-h">1. Acceptance of Terms</div><div class="legal-p">By using Mega Mind Atlas, you agree to these Terms and Conditions. This App is provided as an educational platform for learning about world geography, history, and culture.</div></div>
+    <div class="legal-section"><div class="legal-h">2. Educational Purpose</div><div class="legal-p">All content in the App — including country data, fun facts, currency rates, and quiz questions — is provided for educational and informational purposes only. While we strive for accuracy, data may not always reflect the most current information.</div></div>
+    <div class="legal-section"><div class="legal-h">3. Intellectual Property</div><div class="legal-p">The App's design, code, and structure are original works. Country data is compiled from publicly available educational sources. Flag emojis are standard Unicode characters.</div></div>
+    <div class="legal-section"><div class="legal-h">4. AI-Generated Content</div><div class="legal-p">Quiz questions generated by Claude AI are for entertainment and educational purposes only. The accuracy of AI-generated content is not guaranteed. Always verify important facts from authoritative sources.</div></div>
+    <div class="legal-section"><div class="legal-h">5. Disclaimer of Warranties</div><div class="legal-p">The App is provided "as is" without warranties of any kind. Currency rates shown are approximate and for educational purposes only — do not use them for financial transactions.</div></div>
+    <div class="legal-section"><div class="legal-h">6. Limitation of Liability</div><div class="legal-p">The creators of this App shall not be liable for any inaccuracies in the data presented. Users should verify critical information from official government and financial sources.</div></div>
+    <div class="legal-section"><div class="legal-h">7. Modifications</div><div class="legal-p">These terms may be updated as part of ongoing development. Continued use of the App implies acceptance of any updated terms.</div></div>
+    <div class="legal-updated">Last updated: March 2026 · Mega Mind Atlas v4.0</div>
+  </div>
+</div>
+
+
+
+<div class="exp-overlay" id="expOverlay" onclick="closeExpModal()"></div>
+<div class="exp-modal" id="expModal">
+  <div class="exp-modal-header">
+    <div class="exp-modal-icon" id="expIcon"></div>
+    <div style="flex:1;min-width:0;">
+      <div class="exp-modal-title" id="expTitle"></div>
+      <div class="exp-modal-sub" id="expSub"></div>
+    </div>
+    <button class="exp-modal-close" onclick="closeExpModal()">✕</button>
+  </div>
+  <div class="exp-modal-body" id="expBody"></div>
+</div>
+
+
+<div class="auth-overlay" id="authOverlay" onclick="closeAuthModal()"></div>
+<div class="auth-modal" id="authModal">
+  <button class="modal-close" onclick="closeAuthModal()" style="position:absolute;top:1.1rem;right:1.2rem;z-index:1">✕</button>
+
+  
+  <div id="loginScreen">
+    <div class="auth-logo">🌍</div>
+    <div class="auth-title">Welcome Back</div>
+    <div class="auth-sub">Login to your Mega Mind Atlas account</div>
+    <div class="auth-social-row">
+      <button class="social-btn" onclick="socialLogin('Google')"><span>🔴</span> Google</button>
+      <button class="social-btn" onclick="socialLogin('GitHub')"><span>⚫</span> GitHub</button>
+    </div>
+    <div class="auth-divider"><span>or login with email</span></div>
+    <div class="auth-field">
+      <label>📧 Email</label>
+      <input type="email" id="loginEmail" placeholder="you@example.com" />
+    </div>
+    <div class="auth-field">
+      <label>🔒 Password</label>
+      <div style="position:relative">
+        <input type="password" id="loginPassword" placeholder="Enter your password" />
+        <button onclick="togglePwd('loginPassword',this)" class="pwd-toggle">👁️</button>
+      </div>
+    </div>
+    <div style="text-align:right;margin-bottom:1rem">
+      <button onclick="showScreen('forgotScreen')" class="auth-link">Forgot password?</button>
+    </div>
+    <div class="auth-error" id="loginError"></div>
+    <button class="auth-submit-btn" onclick="loginUser()">Login →</button>
+    <div class="auth-switch">Don't have an account? <button onclick="showScreen('registerScreen')" class="auth-link">Sign up</button></div>
+  </div>
+
+  
+  <div id="registerScreen" style="display:none">
+    <div class="auth-logo">✨</div>
+    <div class="auth-title">Create Account</div>
+    <div class="auth-sub">Join Mega Mind Atlas today — it's free</div>
+    <div class="auth-social-row">
+      <button class="social-btn" onclick="socialLogin('Google')"><span>🔴</span> Google</button>
+      <button class="social-btn" onclick="socialLogin('GitHub')"><span>⚫</span> GitHub</button>
+    </div>
+    <div class="auth-divider"><span>or sign up with email</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.7rem">
+      <div class="auth-field">
+        <label>👤 First Name</label>
+        <input type="text" id="regFirst" placeholder="First name" />
+      </div>
+      <div class="auth-field">
+        <label>👤 Last Name</label>
+        <input type="text" id="regLast" placeholder="Last name" />
+      </div>
+    </div>
+    <div class="auth-field">
+      <label>📧 Email</label>
+      <input type="email" id="regEmail" placeholder="you@example.com" />
+    </div>
+    <div class="auth-field">
+      <label>🔒 Password</label>
+      <div style="position:relative">
+        <input type="password" id="regPassword" placeholder="Min. 6 characters" />
+        <button onclick="togglePwd('regPassword',this)" class="pwd-toggle">👁️</button>
+      </div>
+    </div>
+    <div class="auth-field">
+      <label>🌍 Favourite Region</label>
+      <select id="regRegion" class="settings-select" style="width:100%;padding:.55rem .8rem;border-radius:10px;">
+        <option>🌍 Worldwide</option>
+        <option>🌏 Asia</option>
+        <option>🌎 Europe</option>
+        <option>🌎 Americas</option>
+        <option>🌍 Africa</option>
+        <option>🌊 Oceania</option>
+      </select>
+    </div>
+    <div class="auth-error" id="regError"></div>
+    <button class="auth-submit-btn" onclick="registerUser()">Create Account →</button>
+    <div class="auth-switch">Already have an account? <button onclick="showScreen('loginScreen')" class="auth-link">Login</button></div>
+  </div>
+
+  
+  <div id="forgotScreen" style="display:none">
+    <div class="auth-logo">🔑</div>
+    <div class="auth-title">Reset Password</div>
+    <div class="auth-sub">Enter your email and we'll send a reset link</div>
+    <div class="auth-field">
+      <label>📧 Email</label>
+      <input type="email" id="forgotEmail" placeholder="you@example.com" />
+    </div>
+    <div class="auth-error" id="forgotError"></div>
+    <button class="auth-submit-btn" onclick="forgotPassword()">Send Reset Link →</button>
+    <div class="auth-switch"><button onclick="showScreen('loginScreen')" class="auth-link">← Back to Login</button></div>
+  </div>
+
+  
+  <div id="authSuccessScreen" style="display:none;text-align:center;padding:1rem 0">
+    <div style="font-size:3.5rem;margin-bottom:.8rem" id="successIcon">🎉</div>
+    <div class="auth-title" id="successTitle">Welcome!</div>
+    <div class="auth-sub" id="successMsg">You are now logged in.</div>
+    <button class="auth-submit-btn" onclick="closeAuthModal()" style="margin-top:1.2rem">Start Exploring 🌍</button>
+  </div>
+</div>
+
+
+<div class="profile-modal-overlay" id="profileModalOverlay" onclick="closeProfileModal()"></div>
+<div class="profile-modal" id="profileModalEl">
+  <div class="modal-header" style="border-bottom:1px solid var(--border);padding:1.2rem 1.4rem 1rem;">
+    <div class="modal-title">👤 My Profile</div>
+    <button class="modal-close" onclick="closeProfileModal()">✕</button>
+  </div>
+  <div class="modal-body">
+    
+    <div style="text-align:center;margin-bottom:1.5rem;padding-bottom:1.2rem;border-bottom:1px solid var(--border)">
+      <div id="profileBigAvatar" style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent4));display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:900;color:#fff;margin:0 auto .8rem;font-family:'Syne',sans-serif;">?</div>
+      <div id="profileFullName" style="font-size:1.1rem;font-weight:800;margin-bottom:.2rem">Guest User</div>
+      <div id="profileEmailDisplay" style="font-size:.78rem;color:var(--text2);font-family:'DM Mono',monospace">Not logged in</div>
+      <div id="profileJoinDate" style="font-size:.7rem;color:var(--text2);margin-top:.3rem">—</div>
+    </div>
+
+    
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:1.3rem;" id="profileStats">
+      <div class="stat-box"><div class="stat-box-val" id="pStatFavs">0</div><div class="stat-box-lbl">Favourites</div></div>
+      <div class="stat-box"><div class="stat-box-val" id="pStatHistory">0</div><div class="stat-box-lbl">Visited</div></div>
+      <div class="stat-box"><div class="stat-box-val" id="pStatQuizzes">0</div><div class="stat-box-lbl">Quizzes</div></div>
+    </div>
+
+    
+    <div class="settings-group" id="profileEditSection">
+      <div class="settings-label">✏️ Edit Profile</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:.8rem">
+        <div class="auth-field" style="margin:0"><label style="font-size:.7rem">First Name</label><input type="text" id="editFirst" class="auth-input" style="margin-top:.3rem"/></div>
+        <div class="auth-field" style="margin:0"><label style="font-size:.7rem">Last Name</label><input type="text" id="editLast" class="auth-input" style="margin-top:.3rem"/></div>
+      </div>
+      <div class="auth-field" style="margin-bottom:.8rem"><label style="font-size:.7rem">Bio</label><textarea id="editBio" placeholder="Tell us about yourself…" style="width:100%;min-height:70px;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.6rem .8rem;color:var(--text);font-family:'Syne',sans-serif;font-size:.82rem;resize:none;outline:none;box-sizing:border-box;margin-top:.3rem;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"></textarea></div>
+      <div class="auth-field" style="margin-bottom:.9rem"><label style="font-size:.7rem">Favourite Region</label>
+        <select id="editRegion" class="settings-select" style="width:100%;padding:.5rem .8rem;margin-top:.3rem;border-radius:10px;">
+          <option>🌍 Worldwide</option><option>🌏 Asia</option><option>🌎 Europe</option><option>🌎 Americas</option><option>🌍 Africa</option><option>🌊 Oceania</option>
+        </select>
+      </div>
+      <button onclick="saveProfile()" style="width:100%;padding:.8rem;background:linear-gradient(135deg,var(--accent),var(--accent4));border:none;border-radius:12px;color:#fff;font-family:'Syne',sans-serif;font-size:.9rem;font-weight:800;cursor:pointer;">Save Changes ✓</button>
+    </div>
+
+    
+    <div class="settings-group" style="border:1px solid rgba(239,68,68,.25);background:rgba(239,68,68,.04)">
+      <div class="settings-label" style="color:#ef4444">⚠️ Danger Zone</div>
+      <div class="settings-row">
+        <div><div class="settings-key">Logout</div><div class="settings-desc">Sign out of your account</div></div>
+        <button onclick="logoutUser()" style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:#ef4444;padding:.35rem .8rem;font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;cursor:pointer;">Logout</button>
+      </div>
+      <div class="settings-row">
+        <div><div class="settings-key">Delete Account</div><div class="settings-desc">Permanently delete all your data</div></div>
+        <button onclick="deleteAccount()" style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:#ef4444;padding:.35rem .8rem;font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;cursor:pointer;">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PIN LOCK OVERLAY ══ -->
+<div id="pinLockOverlay" style="display:none;position:fixed;inset:0;background:var(--bg);z-index:9998;flex-direction:column;align-items:center;justify-content:center">
+  <div style="text-align:center;max-width:320px;width:90%">
+    <div style="font-size:3rem;margin-bottom:.8rem">🔒</div>
+    <div style="font-size:1.3rem;font-weight:900;margin-bottom:.3rem" id="pinOverlayTitle">App Locked</div>
+    <div style="font-size:.82rem;color:var(--text2);margin-bottom:2rem" id="pinOverlaySub">Enter your 4-digit PIN to continue</div>
+    <!-- Dots display -->
+    <div style="display:flex;justify-content:center;gap:.8rem;margin-bottom:2rem" id="pinDots">
+      <div class="pin-dot" id="pd0"></div>
+      <div class="pin-dot" id="pd1"></div>
+      <div class="pin-dot" id="pd2"></div>
+      <div class="pin-dot" id="pd3"></div>
+    </div>
+    <div id="pinError" style="color:#ef4444;font-size:.8rem;min-height:1.2rem;margin-bottom:.8rem;font-weight:700"></div>
+    <!-- Number pad -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:260px;margin:0 auto">
+      <button class="pin-key" onclick="pinPress(1)">1</button>
+      <button class="pin-key" onclick="pinPress(2)">2</button>
+      <button class="pin-key" onclick="pinPress(3)">3</button>
+      <button class="pin-key" onclick="pinPress(4)">4</button>
+      <button class="pin-key" onclick="pinPress(5)">5</button>
+      <button class="pin-key" onclick="pinPress(6)">6</button>
+      <button class="pin-key" onclick="pinPress(7)">7</button>
+      <button class="pin-key" onclick="pinPress(8)">8</button>
+      <button class="pin-key" onclick="pinPress(9)">9</button>
+      <div></div>
+      <button class="pin-key pin-key-0" onclick="pinPress(0)">0</button>
+      <button class="pin-key pin-key-del" onclick="pinDelete()">⌫</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PIN SETUP MODAL ══ -->
+<div id="pinSetupOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);z-index:9999;align-items:center;justify-content:center">
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:24px;padding:2rem;width:min(360px,94vw);text-align:center;box-shadow:0 32px 80px rgba(0,0,0,.4)">
+    <div style="font-size:2.5rem;margin-bottom:.7rem" id="pinSetupIcon">🔐</div>
+    <div style="font-size:1.1rem;font-weight:900;margin-bottom:.3rem" id="pinSetupTitle">Set PIN Lock</div>
+    <div style="font-size:.8rem;color:var(--text2);margin-bottom:1.5rem" id="pinSetupSub">Enter a 4-digit PIN to protect your app</div>
+    <!-- Dots -->
+    <div style="display:flex;justify-content:center;gap:.8rem;margin-bottom:1.5rem" id="setupDots">
+      <div class="pin-dot" id="sd0"></div>
+      <div class="pin-dot" id="sd1"></div>
+      <div class="pin-dot" id="sd2"></div>
+      <div class="pin-dot" id="sd3"></div>
+    </div>
+    <div id="pinSetupError" style="color:#ef4444;font-size:.78rem;min-height:1rem;margin-bottom:.8rem;font-weight:700"></div>
+    <!-- Numpad -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;max-width:240px;margin:0 auto 1.2rem">
+      <button class="pin-key" onclick="setupPinPress(1)">1</button>
+      <button class="pin-key" onclick="setupPinPress(2)">2</button>
+      <button class="pin-key" onclick="setupPinPress(3)">3</button>
+      <button class="pin-key" onclick="setupPinPress(4)">4</button>
+      <button class="pin-key" onclick="setupPinPress(5)">5</button>
+      <button class="pin-key" onclick="setupPinPress(6)">6</button>
+      <button class="pin-key" onclick="setupPinPress(7)">7</button>
+      <button class="pin-key" onclick="setupPinPress(8)">8</button>
+      <button class="pin-key" onclick="setupPinPress(9)">9</button>
+      <div></div>
+      <button class="pin-key pin-key-0" onclick="setupPinPress(0)">0</button>
+      <button class="pin-key pin-key-del" onclick="setupPinDelete()">⌫</button>
+    </div>
+    <button onclick="closePinSetup()" style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.5rem 1.5rem;font-family:var(--font-body);font-size:.82rem;font-weight:700;cursor:pointer;color:var(--text2)">Cancel</button>
+  </div>
+</div>
+
+</div><!-- /mainApp -->
+
+<!-- API Key Modal -->
+<div id="apiKeyModal" style="position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);z-index:99998;display:none;opacity:0;transition:opacity .2s;align-items:center;justify-content:center;">
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:22px;width:min(480px,94vw);padding:2rem;box-shadow:0 28px 80px rgba(0,0,0,.5);">
+    <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem;">
+      <span style="font-size:2rem;">🔑</span>
+      <div><div style="font-size:1.1rem;font-weight:900;">Groq API Key</div>
+      <div style="font-size:.75rem;color:var(--text2);">Free key from console.groq.com</div></div>
+    </div>
+    <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem;margin-bottom:1rem;font-size:.78rem;color:var(--text2);line-height:1.6;">
+      Get FREE key: <strong style="color:var(--accent);">console.groq.com</strong> → Sign Up → API Keys → Create Key<br>
+      <span style="color:var(--accent2);">✅ No credit card needed!</span>
+    </div>
+    <div style="position:relative;margin-bottom:1rem;">
+      <input id="apiKeyInput" type="password" placeholder="gsk_..."
+        style="width:100%;background:var(--surface2);border:1.5px solid var(--border);border-radius:12px;padding:.7rem .9rem;color:var(--text);font-family:monospace;font-size:.85rem;outline:none;box-sizing:border-box;"
+        onkeydown="if(event.key==='Enter')saveApiKey()">
+    </div>
+    <div style="display:flex;gap:.7rem;">
+      <button onclick="saveApiKey()" style="flex:1;padding:.75rem;background:linear-gradient(135deg,var(--accent),var(--accent4));border:none;border-radius:12px;color:#fff;font-weight:800;font-size:.9rem;cursor:pointer;">Save & Enable AI</button>
+      <button onclick="closeApiKeyModal()" style="padding:.75rem 1.2rem;background:var(--surface2);border:1px solid var(--border);border-radius:12px;color:var(--text2);font-weight:700;cursor:pointer;">Cancel</button>
+    </div>
+    <div style="margin-top:.8rem;font-size:.7rem;color:var(--text2);text-align:center;">🔒 Stored only in your browser. Never shared.</div>
+  </div>
+</div>
+
+<!-- Culture AI Deep-Dive Modal -->
+<div id="cultAIOverlay" style="position:fixed;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(8px);z-index:9000;display:none;opacity:0;transition:opacity .3s;align-items:center;justify-content:center;padding:1rem;">
+  <div id="cultAIModal" style="background:var(--card);border:1px solid var(--border);border-radius:24px;width:min(700px,96vw);max-height:90vh;overflow-y:auto;padding:0;box-shadow:0 28px 80px rgba(0,0,0,.5);transform:scale(.95);transition:transform .3s,opacity .3s;opacity:0;">
+    <div style="position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--border);padding:1.1rem 1.4rem;display:flex;align-items:center;gap:.9rem;z-index:1;border-radius:24px 24px 0 0;">
+      <div id="cultAIIcon" style="font-size:2.6rem;flex-shrink:0;line-height:1;"></div>
+      <div style="flex:1;min-width:0;">
+        <div id="cultAITitle" style="font-size:1.05rem;font-weight:900;letter-spacing:-.02em;margin-bottom:.15rem;"></div>
+        <div id="cultAISub" style="font-size:.72rem;color:var(--accent);font-weight:700;font-family:var(--font-mono);"></div>
+      </div>
+      <button onclick="closeCultAI()" style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;width:34px;height:34px;font-size:1rem;cursor:pointer;color:var(--text2);display:flex;align-items:center;justify-content:center;">&#10005;</button>
+    </div>
+    <div id="cultAIBody" style="padding:1.4rem 1.6rem 2rem;font-size:.87rem;line-height:1.9;color:var(--text);"></div>
+  </div>
+</div>
+</body>
+</html>
